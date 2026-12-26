@@ -5,13 +5,6 @@
 ## 📌 Project Overview
 An interactive HR Dynamic Dashboard built in Microsoft Excel to visualize workforce data, headcount trends, attrition, and employee diversity at a glance. This project was created as a hands-on practice dashboard while learning Excel data visualization and dashboard design.
 
-## 📊 Key Metrics (KPIs)
-* **Total Employees:** 173
-* **Active Employees:** 120
-* **Attrition Employees:** 47
-* **Attrition Rate:** 27%
-* **Transfer Employees:** 6
-
 ## 🔄 What I Did (Workflow)
 1. **Data Collection & Cleaning:** Started with raw data of **173 employees**, cleaned it, and organized it into a structured Excel table.
 2. **Pivot Tables:** Built multiple Pivot Tables to summarize the employee data by different categories.
